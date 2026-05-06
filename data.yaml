@@ -1,0 +1,10 @@
+path: D:/MTP/YOLO/dataset
+
+train: train/images
+val: val/images
+test: test/images
+
+names:
+  0: ripe
+  1: unripe
+  2: overripe
